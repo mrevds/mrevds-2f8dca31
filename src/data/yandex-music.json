@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-01T19:48:10.857Z",
+  "fetchedAt": "2026-12-03T00:57:19.557Z",
   "user": {
     "uid": 1560555065,
     "login": "muratbaev.den",
@@ -2671,5 +2671,5 @@
     }
   ],
   "likedTracksCount": 1429,
-  "totalLikedTracks": 1164
+  "totalLikedTracks": 1165
 }
