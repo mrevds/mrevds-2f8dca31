@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-06T10:45:46.190Z",
+  "fetchedAt": "2026-12-07T11:58:35.732Z",
   "user": {
     "uid": 1560555065,
     "login": "muratbaev.den",
@@ -792,9 +792,9 @@
       "artists": [
         "Balu Brigada"
       ],
-      "cover": "https://music-avatars.music.yandex.net/get-music-content/16508792/c11b1c4b.a.37964579-1/200x200",
-      "albumTitle": "Portal",
-      "albumId": 37964579,
+      "cover": "https://music-avatars.music.yandex.net/get-music-content/20837190/b35831fa.a.45350518-1/200x200",
+      "albumTitle": "Portal (The Otherside)",
+      "albumId": 45350518,
       "genre": "pop",
       "likedAt": "2026-07-06T13:06:25+00:00",
       "durationMs": 383400
