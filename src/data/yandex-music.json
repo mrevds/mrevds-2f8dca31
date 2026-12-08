@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-07T11:58:35.732Z",
+  "fetchedAt": "2026-12-08T13:36:44.674Z",
   "user": {
     "uid": 1560555065,
     "login": "muratbaev.den",
@@ -1905,19 +1905,6 @@
       "durationMs": 197500
     },
     {
-      "id": "107302576",
-      "title": "Tasjúrek",
-      "artists": [
-        "Bella K."
-      ],
-      "cover": "https://music-avatars.music.yandex.net/get-music-content/6296749/f92e3722.a.23518216-1/200x200",
-      "albumTitle": "Tasjúrek",
-      "albumId": 23518216,
-      "genre": "pop",
-      "likedAt": "2026-04-21T12:53:10+00:00",
-      "durationMs": 193630
-    },
-    {
       "id": "143319160",
       "title": "sezgim keledi",
       "artists": [
@@ -2668,8 +2655,21 @@
       "genre": "alternative",
       "likedAt": "2026-03-11T16:22:44+00:00",
       "durationMs": 205410
+    },
+    {
+      "id": "54019214",
+      "title": "На всю жизнь",
+      "artists": [
+        "противотень"
+      ],
+      "cover": "https://music-avatars.music.yandex.net/get-music-content/95061/0e8300fb.a.7757002-1/200x200",
+      "albumTitle": "С неба падали тысячи птиц",
+      "albumId": 7757002,
+      "genre": "alternative",
+      "likedAt": "2026-03-11T10:30:26+00:00",
+      "durationMs": 183950
     }
   ],
   "likedTracksCount": 1429,
-  "totalLikedTracks": 1166
+  "totalLikedTracks": 1165
 }
