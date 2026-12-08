@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-07T12:28:57.681Z",
+  "fetchedAt": "2026-12-08T13:51:31.405Z",
   "username": "mrevds",
-  "ranking": 600624,
+  "ranking": 600938,
   "solved": {
     "all": 273,
     "easy": 173,
@@ -10,10 +10,10 @@
     "hard": 7
   },
   "total": {
-    "all": 4137,
+    "all": 4138,
     "easy": 979,
     "medium": 2160,
-    "hard": 998
+    "hard": 999
   },
   "languages": [
     {
