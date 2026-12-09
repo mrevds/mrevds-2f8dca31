@@ -1,6 +1,6 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-08T13:36:44.674Z",
+  "fetchedAt": "2026-12-09T15:21:27.761Z",
   "user": {
     "uid": 1560555065,
     "login": "muratbaev.den",
@@ -30,7 +30,7 @@
       "cover": "https://music-avatars.music.yandex.net/get-music-content/17722696/057e329e.a.42095264-1/200x200",
       "albumTitle": "MAID OF HONOUR",
       "albumId": 42095264,
-      "genre": "foreignrap",
+      "genre": "rap",
       "likedAt": "2026-08-10T16:50:28+00:00",
       "durationMs": 243230
     },
@@ -687,7 +687,7 @@
       "cover": "https://music-avatars.music.yandex.net/get-music-content/17722696/057e329e.a.42095264-1/200x200",
       "albumTitle": "MAID OF HONOUR",
       "albumId": 42095264,
-      "genre": "foreignrap",
+      "genre": "rap",
       "likedAt": "2026-07-09T03:27:21+00:00",
       "durationMs": 259860
     },
@@ -1555,7 +1555,7 @@
       "cover": "https://music-avatars.music.yandex.net/get-music-content/17722696/057e329e.a.42095264-1/200x200",
       "albumTitle": "MAID OF HONOUR",
       "albumId": 42095264,
-      "genre": "foreignrap",
+      "genre": "rap",
       "likedAt": "2026-05-19T09:08:18+00:00",
       "durationMs": 193740
     },
