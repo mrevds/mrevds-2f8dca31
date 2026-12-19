@@ -1,8 +1,8 @@
 {
   "ok": true,
-  "fetchedAt": "2026-12-18T09:01:29.804Z",
+  "fetchedAt": "2026-12-19T08:49:15.884Z",
   "username": "mrevds",
-  "ranking": 603609,
+  "ranking": 603854,
   "solved": {
     "all": 273,
     "easy": 173,
@@ -88,7 +88,7 @@
   "contest": {
     "rating": 1414.272,
     "attendedContestsCount": 1,
-    "topPercentage": 77.41
+    "topPercentage": 77.39
   },
   "recent": [
     {
